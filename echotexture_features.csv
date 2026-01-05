@@ -1,0 +1,7 @@
+Gradient_Mean_value,Homogenity,Contrast,Correlation,Energy,Entropy,Percentage_non-zero_Gradients,St._Deviation,Label
+0.45,0.60,1.25,0.80,0.50,2.10,35,0.12,Low
+0.50,0.62,1.40,0.82,0.55,2.30,38,0.15,Low
+0.62,0.68,1.80,0.85,0.60,2.80,42,0.18,Medium
+0.70,0.72,2.00,0.88,0.65,3.10,45,0.20,Medium
+0.85,0.78,2.50,0.90,0.72,3.60,50,0.25,High
+0.90,0.82,2.70,0.93,0.78,3.90,55,0.28,High
